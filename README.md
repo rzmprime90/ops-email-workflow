@@ -10,7 +10,7 @@ Managing hundreds of external organizations across a 10+ step onboarding lifecyc
 • Template Sprawl: Maintaining separate email drafts for conditional add-ons (e.g., including optional chat-channel invites alongside document requests) causes manual copy-paste errors.
 • Strict IT Constraints: Enterprise workstations often block pip installations, third-party desktop apps, and automated SMTP scripts.
 
-💡** The Solution**
+💡 **The Solution**
 
 A single-file (index.html) client-side web application that runs locally in any modern browser with zero server, zero dependencies, and zero installation:
 • 1-Click CSV Ingestion: Bulk-import clean organization lists from spreadsheet exports without duplicating existing records.
@@ -19,7 +19,7 @@ A single-file (index.html) client-side web application that runs locally in any 
 • Copy & Auto-Advance Workflow: Copies the finalized email body to the clipboard while automatically logging the send timestamp and advancing the stakeholder's workflow stage.
 • Portable State Backups: Stores working state locally in the browser (localStorage) with one-click .json and .csv export/import for safe offline backups.
 
-🛠️** Tech Stack**
+🛠️ **Tech Stack**
 
 • Frontend: Vanilla HTML5, CSS3, JavaScript (ES6+)
 • Data Persistence: Browser localStorage + Client-side CSV/JSON FileReader & Blob export
