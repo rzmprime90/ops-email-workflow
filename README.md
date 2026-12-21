@@ -25,7 +25,7 @@ A single-file (index.html) client-side web application that runs locally in any 
 • Data Persistence: Browser localStorage + Client-side CSV/JSON FileReader & Blob export
 • Design Philosophy: Single-file portability, zero external CDN dependencies (100% air-gapped/offline compatible)
 
-🚀 Quick Start
+🚀 **Quick Start**
 
 1. Download index.html (or open the live GitHub Pages demo).
 2. Load sample_data.csv (or paste your own CSV headers/rows) in the Import Data tab.
